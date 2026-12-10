@@ -34,7 +34,7 @@ jobs:
                      "ndk;${NDK_VERSION}" "cmake;${CMAKE_VERSION}"
           echo "ANDROID_NDK_ROOT=${ANDROID_SDK_ROOT}/ndk/${NDK_VERSION}" >> "$GITHUB_ENV"
 
-      - name: Herramientas de compilación (autotools no requerido: se usa el tarball de LibreDWG)
+      - name: "Herramientas de compilación (autotools no requerido: se usa el tarball de LibreDWG)"
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends make curl xz-utils
 
       - name: Cache de LibreDWG compilado
