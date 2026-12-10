@@ -1,2 +1,0 @@
--keep class com.chavin.lector.NativeLib { *; }
--keepclasseswithmembernames class * { native <methods>; }
